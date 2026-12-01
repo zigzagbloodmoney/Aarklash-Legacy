@@ -204,4 +204,4 @@ This repository serves as the official landing page for Aarklash: Legacy. The so
 **Get the most recent version of Aarklash: Legacy today!**
 
 ---
-**Last updated:** 2026-11-30 11:04:15 UTC
+**Last updated:** 2026-12-01 01:04:45 UTC
